@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover delicious recipes from around the world with FlavorNest."
+    />
+
+    <title>FlavorNest | Home</title>
+
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/main.js" type="module"></script>
+  </head>
+
+  <body>
+    <header id="main-header"></header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero">
+        <div class="hero-content">
+          <h1>What are we cooking today?</h1>
+          <p>Discover delicious recipes from around the world.</p>
+
+          <form id="search-form">
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Find a recipe..."
+              aria-label="Find a recipe"
+              required
+            />
+            <button type="submit">Search</button>
+          </form>
+
+          <button id="surprise-me" disabled>Surprise me</button>
+        </div>
+
+        <img
+          class="hero-image"
+          src="/images/hero.webp"
+          alt="Grilled chicken with rice and vegetables"
+        />
+      </section>
+
+      <!-- Recipe categories -->
+      <section class="recipe-categories">
+        <h2>Explore by category</h2>
+
+        <div class="category-list">
+          <div class="category-card">
+            <img
+              src="/images/chicken.webp"
+              alt="Roasted chicken"
+              loading="lazy"
+            />
+            <h3>Chicken</h3>
+          </div>
+
+          <div class="category-card">
+            <img src="/images/pasta.webp" alt="Italian pasta" loading="lazy" />
+            <h3>Pasta</h3>
+          </div>
+
+          <div class="category-card">
+            <img
+              src="/images/seafood.webp"
+              alt="Grilled salmon"
+              loading="lazy"
+            />
+            <h3>Seafood</h3>
+          </div>
+
+          <div class="category-card">
+            <img
+              src="/images/dessert.webp"
+              alt="Chocolate cake"
+              loading="lazy"
+            />
+            <h3>Dessert</h3>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured recipes -->
+      <section class="recipes">
+        <h2>Featured recipes</h2>
+        <ul class="recipe-list"></ul>
+      </section>
+    </main>
+
+    <footer id="main-footer"></footer>
+  </body>
+</html>
